@@ -1,0 +1,12 @@
+{
+  "name": "transcript-formatter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "transcript-formatter": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
