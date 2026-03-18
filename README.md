@@ -2,6 +2,8 @@
 
 Automate Drupal transcript formatting for speaker labels and apostrophes.
 
+You can provide either transcript HTML or a Word `.docx` file.
+
 ## What it does
 
 Given transcript HTML like:
@@ -27,11 +29,18 @@ It outputs HTML where:
 ### 1) Requirements
 
 - Node.js 18+
+- A `.docx` transcript is supported when running from a file path
 
 ### 2) Run with an input file
 
 ```bash
 node src/cli.js transcript.html > transcript.formatted.html
+```
+
+You can also pass a Word document directly:
+
+```bash
+node src/cli.js transcript.docx > transcript.formatted.html
 ```
 
 ### 3) Or run from stdin
